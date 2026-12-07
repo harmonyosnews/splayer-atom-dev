@@ -135,17 +135,17 @@ cd /tmp/splayer-atom-install
 | ------------- | ------------------------------------------------------------------ |
 | 包闸门        | `package-multiarch.sh` + `check-multiarch-package.sh` **2/2 PASS** |
 | x86_64 glibc  | 所有变体最高 **GLIBC_2.30**（Debian 11.11 容器）                   |
-| aarch64 glibc | 最高 **GLIBC_2.38**（.111 原生构建）                               |
+| aarch64 glibc | 最高 **GLIBC_2.38**（ARM 构建机原生构建）                          |
 | 使用手册      | <页数> 页；<字节数> B                                              |
 | Release       | `v<version>`（id `<release-id>`）                                  |
 | 资产回读      | 6 个资产 uploaded；手册公开下载 HTTP 200                           |
 
-| 宿主   | 变体 | 部署读数                                                 |
+| 目标机 | 变体 | 部署读数                                                 |
 | ------ | ---- | -------------------------------------------------------- |
-| `.102` | v2   | <version> / <commit>；API/Web 200；恢复原停止状态        |
-| `.105` | v4   | <version> / <commit>；仅部署；恢复原停止状态             |
-| `.137` | v4   | <version> / <commit>；API/Web 200；保持原运行状态        |
-| `.227` | v4   | <version> / <commit>；仅部署；默认 14558；恢复原停止状态 |
+| host A | v2   | <version> / <commit>；API/Web 200；恢复原停止状态        |
+| host B | v4   | <version> / <commit>；仅部署；恢复原停止状态             |
+| host C | v4   | <version> / <commit>；API/Web 200；保持原运行状态        |
+| host D | v4   | <version> / <commit>；仅部署；默认 14558；恢复原停止状态 |
 
 | 资产                                      |  字节数 | sha256  |
 | ----------------------------------------- | ------: | ------- |
