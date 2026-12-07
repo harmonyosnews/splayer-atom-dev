@@ -27,6 +27,15 @@
 
 `.agents/skills` 是本地的技能发现入口，指向 `ai/skills`；`.agents/` 被 `.gitignore` 忽略，不会入库。
 
+## 本地技能发现
+
+新克隆后执行一次，让 ZCode 仍从 `.agents/skills` 发现技能，真实文件只在 `ai/skills/`：
+
+```bash
+mkdir -p .agents
+ln -sfn ../ai/skills .agents/skills
+```
+
 ## 维护规则
 
 - 规则变更先改 `AGENTS.md`，再改工具适配文件；不要在本目录新增第二份架构/类型/测试清单。
